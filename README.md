@@ -10,9 +10,7 @@ En 2014 comencé a trabajar con distintos motores y lenguajes de programación, 
 </td>
 <td valign="top" width="36%">
 <br>
- 
-<h6>actualmente desarrollo:</h6>
- 
+
 **Remo**<br>v0.1: socios, planes, pagos y torniquete simulado
  
 **Champion**<br>vitrina de eventos pasados
