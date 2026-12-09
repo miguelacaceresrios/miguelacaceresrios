@@ -98,7 +98,6 @@ Más de 20 herramientas de música en el navegador para un sello independiente c
  
 <img src="https://img.shields.io/badge/three.js-30363d?style=flat-square" alt="three.js"> <img src="https://img.shields.io/badge/WebGPU-30363d?style=flat-square" alt="WebGPU"> <img src="https://img.shields.io/badge/[TU_STACK]-30363d?style=flat-square" alt="[TU STACK]">
  
-**Mi rol** &nbsp; [qué construiste tú]<br>
 **Globo** &nbsp; mapa 3D de artistas en WebGPU, 11 idiomas<br>
 **En vivo** &nbsp; servidor propio para streams y chat
  
