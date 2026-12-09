@@ -11,7 +11,7 @@ En 2014 comencé a trabajar con distintos motores y lenguajes de programación, 
 <td valign="top" width="36%">
 <br>
  
-<h2>desarrollando:</h2>
+<h6>actualmente desarrollo:</h6>
  
 **Remo**<br>v0.1: socios, planes, pagos y torniquete simulado
  
@@ -130,6 +130,6 @@ El torniquete nunca abre dos veces.
  
 <br>
  
-<p align="center"><sub>El resto (juegos, música, herramientas) está en <a href="https://github.com/miguelacaceresr"></a></sub></p>
+<p align="center"><sub>El resto (juegos, música, herramientas) está en <a href="https://github.com/miguelacaceresr">miguelacaceresr </a></sub></p>
  
  
