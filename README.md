@@ -130,6 +130,6 @@ El torniquete nunca abre dos veces.
  
 <br>
  
-<p align="center"><sub>El resto (juegos, música, herramientas) está en <a href="https://github.com/TU-OTRO-PERFIL">TU-OTRO-PERFIL</a></sub></p>
+<p align="center"><sub>El resto (juegos, música, herramientas) está en <a href="https://github.com/miguelacaceresr"></a></sub></p>
  
  
