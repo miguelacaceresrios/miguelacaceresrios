@@ -61,7 +61,7 @@ Más de 20 herramientas de música en el navegador para un sello independiente c
  
 <br>
  
-<a href="https://electricsunshinecult.com/">electricsunshinecult.com</a> &nbsp;&nbsp; <a href="https://electricsunshinecult.com">/globe</a>
+<a href="https://electricsunshinecult.com/">electricsunshinecult.com</a> &nbsp;&nbsp; <a href="https://electricsunshinecult.com"></a>
  
 <br>
 </td>
