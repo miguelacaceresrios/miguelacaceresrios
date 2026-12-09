@@ -11,7 +11,7 @@ Programo desde 2012 y dirijo Isometrical Digital Solutions, donde construimos si
 <td valign="top" width="36%">
 <br>
  
-<h6>AHORA — DICIEMBRE 2026</h6>
+<h6>actualmente desarrollo:</h6>
  
 **Remo**<br>v0.1: socios, planes, pagos y torniquete simulado
  
