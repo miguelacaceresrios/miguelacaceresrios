@@ -2,7 +2,9 @@
  
 <h2>SOBRE MÍ</h2>
  
-Programo desde 2012 y dirijo Isometrical Digital Solutions, donde construimos sistemas a la medida para negocios. Me interesa lo que no se ve: el modelo de datos, las APIs, los pagos y el despliegue. Busco un equipo donde el backend sea el centro del trabajo.
+Desde 2012 he enfocado mi vida en el desarrollo de videojuegos, una pasión que nació en mi infancia y definió mi camino profesional. Sin contar con herramientas ni guía, mis primeros pasos fueron autodidactas y llenos de ensayo y error.
+
+En 2014 comencé a trabajar con distintos motores y lenguajes de programación, creando mis primeros prototipos. Con el tiempo desarrollé mejores hábitos, dominio técnico y una visión más completa de la ingeniería de software. En 2023 destaqué en mis estudios técnicos y actualmente continúo mi formación universitaria, con la meta de consolidar mi carrera en la industria tecnológica.
  
 <br>
 </td>
