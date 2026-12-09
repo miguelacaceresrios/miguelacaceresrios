@@ -2,8 +2,6 @@
  
 <h2>SOBRE MÍ</h2>
  
-<h3>Backend primero, full-stack cuando hace falta.</h3>
- 
 Programo desde 2012 y dirijo Isometrical Digital Solutions, donde construimos sistemas a la medida para negocios. Me interesa lo que no se ve: el modelo de datos, las APIs, los pagos y el despliegue. Busco un equipo donde el backend sea el centro del trabajo.
  
 <br>
