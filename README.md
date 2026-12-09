@@ -75,7 +75,7 @@ Más de 20 herramientas de música en el navegador para un sello independiente c
 <td valign="top" width="33%">
 <br>
  
-<!--> <img src="assets/collocalia.png" width="100%" alt="Collocalia"> <-->
+<!--> <img src="assets/collocalia.png" width="100%" alt="Collocalia"> <!-->
 
 <h6>v2.5 — MULTIPLATAFORMA</h6>
  
