@@ -83,7 +83,7 @@ Inscripción y pago en línea de los eventos de CrossFit más grandes de Arauca.
  
 <br>
  
-<a href="https://TU-DOMINIO">TU-DOMINIO</a>
+<a href="https://championsportevents.com/"></a>
  
 <br>
 </td>
