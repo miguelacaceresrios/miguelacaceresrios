@@ -31,7 +31,7 @@ En 2014 comencé a trabajar con distintos motores y lenguajes de programación, 
 <td valign="top" width="50%">
 <br>
  
-<h6>EN PRODUCCIÓN</h6>
+<h2>EN DESAROLLO</h2>
  
 <h2>Champion Sport Events</h2>
  
