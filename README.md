@@ -58,7 +58,7 @@ Más de 20 herramientas de música en el navegador para un sello independiente c
  
 <img src="https://img.shields.io/badge/three.js-30363d?style=flat-square&logo=threedotjs&logoColor=c9d1d9" alt="three.js"> <img src="https://img.shields.io/badge/WebGPU-30363d?style=flat-square&logo=webgpu&logoColor=c9d1d9" alt="WebGPU"> <img src="https://img.shields.io/badge/[TU_STACK]-30363d?style=flat-square" alt="[TU STACK]">
  
-**Mi rol:** [qué construiste tú]
+**Mi rol:** dev principal
  
 <br>
  
