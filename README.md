@@ -56,7 +56,7 @@ El pago lo confirma el webhook de Stripe, nunca el navegador.
  
 Más de 20 herramientas de música en el navegador para un sello independiente con más de 100 artistas.
  
-<img src="https://img.shields.io/badge/three.js-30363d?style=flat-square&logo=threedotjs&logoColor=c9d1d9" alt="three.js"> <img src="https://img.shields.io/badge/WebGPU-30363d?style=flat-square&logo=webgpu&logoColor=c9d1d9" alt="WebGPU"> <img src="https://img.shields.io/badge/[TU_STACK]-30363d?style=flat-square" alt="[TU STACK]">
+<img src="https://img.shields.io/badge/three.js-30363d?style=flat-square&logo=threedotjs&logoColor=c9d1d9" alt="three.js"> <img src="https://img.shields.io/badge/WebGPU-30363d?style=flat-square&logo=webgpu&logoColor=c9d1d9" alt="WebGPU"> <img 
  
 **Mi rol:** dev principal
  
