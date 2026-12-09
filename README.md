@@ -76,6 +76,8 @@ Más de 20 herramientas de música en el navegador para un sello independiente c
 <td valign="top" width="33%">
 <br>
  
+<img src="assets/collocalia.png" width="100%" alt="Collocalia">
+
 <h6>v2.5 — MULTIPLATAFORMA</h6>
  
 <h3>Collocalia</h3>
@@ -93,6 +95,8 @@ Abre 23 repos en 1 s, no en 7–9.
 <td valign="top" width="33%">
 <br>
  
+<img src="assets/arca.png" width="100%" alt="Arca">
+
 <h6>DISTRIBUCIÓN</h6>
  
 <h3>Arca</h3>
@@ -110,6 +114,8 @@ Licencias firmadas con Ed25519.
 <td valign="top" width="33%">
 <br>
  
+<img src="assets/remo.png" width="100%" alt="Remo">
+
 <h6>EN DISEÑO</h6>
  
 <h3>Remo</h3>
@@ -131,5 +137,3 @@ El torniquete nunca abre dos veces.
 <br>
  
 <p align="center"><sub>El resto (juegos, música, herramientas) está en <a href="https://github.com/miguelacaceresr">miguelacaceresr </a></sub></p>
- 
- 
