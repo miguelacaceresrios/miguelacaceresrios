@@ -135,4 +135,4 @@ El torniquete nunca abre dos veces.
  
 <br>
  
-<p align="center"><sub>El resto (juegos, música, herramientas) está en <a href="https://github.com/miguelacaceresr">miguelacaceresr </a></sub></p>
+
