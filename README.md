@@ -134,5 +134,3 @@ El torniquete nunca abre dos veces.
 </table>
  
 <br>
- 
-
