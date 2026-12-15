@@ -41,7 +41,7 @@ El pago lo confirma el webhook de Stripe, nunca el navegador.
  
 <br>
  
-<a href="https://championsportevents.com/">championsportevents.com</a>
+<!-- <a href="https://championsportevents.com/">championsportevents.com</a> -->
  
 <br>
 </td>
