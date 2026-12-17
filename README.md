@@ -1,147 +1,119 @@
-<table align="center"> <tr> <td valign="top" width="64%"> <br>
- 
+<table align="center">
+<tr>
+<td valign="top" width="64%">
+
 <h2>SOBRE MÍ</h2>
- 
+
 Desde 2012 he enfocado mi vida en el desarrollo de videojuegos, una pasión que nació en mi infancia y definió mi camino profesional. Sin contar con herramientas ni guía, mis primeros pasos fueron autodidactas y llenos de ensayo y error.
 
 En 2014 comencé a trabajar con distintos motores y lenguajes de programación, creando mis primeros prototipos. Con el tiempo desarrollé mejores hábitos, dominio técnico y una visión más completa de la ingeniería de software. En 2023 destaqué en mis estudios técnicos y actualmente continúo mi formación universitaria, con la meta de consolidar mi carrera en la industria tecnológica.
- 
-<br>
+
 </td>
 <td valign="top" width="36%">
-<br>
-</br>
+
+<h6>EN CURSO</h6>
 
 **Remo**<br>v0.1: socios, planes, pagos y torniquete simulado
- 
-**Champion**<br>vitrina de eventos pasados
- 
-**Arca**<br>flujo de releases automatizado
- 
-<br>
-</td>
-</tr>
-</table>
- 
-<br>
- 
-<table align="center">
-<tr>
-<td valign="top" width="50%">
-<br>
- 
- 
-<h2>Champion Sport Events</h2>
- 
-Inscripción y pago en línea de los eventos de CrossFit más grandes de Arauca.
- 
-<img src="https://img.shields.io/badge/Node.js-30363d?style=flat-square&logo=nodedotjs&logoColor=c9d1d9" alt="Node.js"> <img src="https://img.shields.io/badge/JavaScript-30363d?style=flat-square&logo=javascript&logoColor=c9d1d9" alt="JavaScript"> <img src="https://img.shields.io/badge/SQLite-30363d?style=flat-square&logo=sqlite&logoColor=c9d1d9" alt="SQLite"> <img src="https://img.shields.io/badge/Stripe-30363d?style=flat-square&logo=stripe&logoColor=c9d1d9" alt="Stripe">
- 
-El pago lo confirma el webhook de Stripe, nunca el navegador.
- 
-<br>
- 
-<!-- <a href="https://championsportevents.com/">championsportevents.com</a> -->
- 
-<br>
-</td>
-<td valign="top" width="50%">
-<br>
- 
-<h6>CLIENTE EN EE. UU. — EN PRODUCCIÓN</h6>
- 
-<h2>Electric Sunshine Cult</h2>
- 
-Más de 20 herramientas de música en el navegador para un sello independiente con más de 100 artistas.
- 
-<img src="https://img.shields.io/badge/three.js-30363d?style=flat-square&logo=threedotjs&logoColor=c9d1d9" alt="three.js"> <img src="https://img.shields.io/badge/WebGPU-30363d?style=flat-square&logo=webgpu&logoColor=c9d1d9" alt="WebGPU"> 
- 
-**Mi rol:** dev principal
- 
-<br>
- 
-<a href="https://electricsunshinecult.com/">electricsunshinecult.com</a> &nbsp;&nbsp; <a href="https://electricsunshinecult.com"></a>
- 
-<br>
-</td>
-</tr>
-</table>
- 
-<br>
- 
-<table align="center">
-<tr>
-<td valign="top" width="33%">
-<br>
- 
-<!-- <img src="assets/collocalia.png" width="100%" alt="Collocalia"> -->
 
-<h6>v2.5 — MULTIPLATAFORMA</h6>
- 
-<h3>Collocalia</h3>
- 
-Tus repos como biblioteca; cada uno sube a GitHub en un paso.
- 
-<img src="https://img.shields.io/badge/Go-30363d?style=flat-square&logo=go&logoColor=c9d1d9" alt="Go"> <img src="https://img.shields.io/badge/Wails-30363d?style=flat-square&logo=wails&logoColor=c9d1d9" alt="Wails"> <img src="https://img.shields.io/badge/TypeScript-30363d?style=flat-square&logo=typescript&logoColor=c9d1d9" alt="TypeScript">
- 
-Abre 23 repos en 1 s, no en 7–9.
- 
-<a href="https://github.com/miguelacaceresrios/collocalia">miguelacaceresrios/collocalia</a>
- 
+**Champion**<br>vitrina de eventos pasados
+
+**Arca**<br>flujo de releases automatizado
+
+</td>
+</tr>
+</table>
+
 <br>
+
+<table align="center">
+<tr>
+<td valign="top" width="50%">
+
+<h6>EN PRODUCCIÓN — ARAUCA</h6>
+
+<h2>Champion Sport Events</h2>
+
+Inscripción y pago en línea de los eventos de CrossFit más grandes de Arauca. El pago lo confirma el webhook de Stripe, nunca el navegador.
+
+<img src="https://skillicons.dev/icons?i=nodejs,js,sqlite&theme=dark" height="28" alt="Node.js, JavaScript, SQLite"> &nbsp;<sub>+ Stripe</sub>
+
+<!-- <a href="https://championsportevents.com/">Sitio ↗</a> -->
+
+</td>
+<td valign="top" width="50%">
+
+<h6>CLIENTE EN EE. UU. — EN PRODUCCIÓN</h6>
+
+<h2>Electric Sunshine Cult</h2>
+
+Más de 20 herramientas de música en el navegador para un sello independiente con más de 100 artistas. Dev principal.
+
+<img src="https://skillicons.dev/icons?i=threejs&theme=dark" height="28" alt="three.js"> &nbsp;<sub>+ WebGPU</sub>
+
+<a href="https://electricsunshinecult.com/">Sitio ↗</a>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<h6 align="center">HERRAMIENTAS</h6>
+
+<table align="center">
+<tr>
+<td valign="top" width="33%">
+
+<h6>MULTIPLATAFORMA · v2.5</h6>
+
+<h3>Collocalia</h3>
+
+Tus repos como biblioteca; cada uno sube a GitHub en un paso. Abre 23 repos en 1 s, no en 7–9.
+
+<img src="https://skillicons.dev/icons?i=go,ts&theme=dark" height="28" alt="Go, TypeScript"> &nbsp;<sub>+ Wails</sub>
+
+<a href="https://github.com/miguelacaceresrios/collocalia">Código ↗</a>
+
 </td>
 <td valign="top" width="33%">
-<br>
- 
-<!-- <img src="assets/arca.png" width="100%" alt="Arca"> -->
 
 <h6>DISTRIBUCIÓN</h6>
- 
+
 <h3>Arca</h3>
- 
-Instala y actualiza las apps de un negocio, con o sin internet.
- 
-<img src="https://img.shields.io/badge/Go-30363d?style=flat-square&logo=go&logoColor=c9d1d9" alt="Go"> <img src="https://img.shields.io/badge/HTML5-30363d?style=flat-square&logo=html5&logoColor=c9d1d9" alt="HTML5">
- 
-Licencias firmadas con Ed25519.
- 
-<a href="https://github.com/miguelacaceresrios/Arca">miguelacaceresrios/Arca</a>
- 
-<br>
+
+Instala y actualiza las apps de un negocio, con o sin internet. Licencias firmadas con Ed25519.
+
+<img src="https://skillicons.dev/icons?i=go,html&theme=dark" height="28" alt="Go, HTML5">
+
+<a href="https://github.com/miguelacaceresrios/Arca">Código ↗</a>
+
 </td>
 <td valign="top" width="33%">
-<br>
- 
-<!-- <img src="assets/mo.png" width="100%" alt="Remo"> -->
-
 
 <h6>EN DISEÑO</h6>
- 
+
 <h3>Remo</h3>
- 
-Mensualidades de gimnasio y un torniquete que abre con la cédula.
- 
-<img src="https://img.shields.io/badge/Go-30363d?style=flat-square&logo=go&logoColor=c9d1d9" alt="Go"> <img src="https://img.shields.io/badge/SQLite-30363d?style=flat-square&logo=sqlite&logoColor=c9d1d9" alt="SQLite"> <img src="https://img.shields.io/badge/ESP32-30363d?style=flat-square&logo=espressif&logoColor=c9d1d9" alt="ESP32">
- 
-El torniquete nunca abre dos veces.
- 
-<a href="https://github.com/miguelacaceresrios/remo">miguelacaceresrios/remo</a>
- 
-<br>
+
+Mensualidades de gimnasio y un torniquete que abre con la cédula. Nunca abre dos veces.
+
+<img src="https://skillicons.dev/icons?i=go,sqlite&theme=dark" height="28" alt="Go, SQLite"> &nbsp;<sub>+ ESP32</sub>
+
+<a href="https://github.com/miguelacaceresrios/remo">Código ↗</a>
+
 </td>
- 
 </tr>
 </table>
- 
+
 <br>
 
-<table align="center">
+<h6 align="center">EXTENSIONES PARA VS CODE</h6>
 
+<table align="center">
 <tr>
 <td valign="top" width="28%">
 
-<h6>UI · WORKBENCH</h6>
-<img src="https://img.shields.io/github/package-json/v/miguelacaceresrios/newt/master?style=flat-square&label=&color=30363d" alt="versión">
+<h6>UI · WORKBENCH · <img src="https://img.shields.io/github/package-json/v/miguelacaceresrios/newt/master?style=flat-square&label=&color=30363d" height="14" alt="versión"></h6>
+
 <h3>Newt</h3>
 
 </td>
@@ -149,16 +121,15 @@ El torniquete nunca abre dos veces.
 
 Personaliza la interfaz de VS Code completa (barra de título, pestañas, cursores, wallpaper), no solo los colores. Vuelve a inyectarse sola después de cada update.
 
-<img src="https://img.shields.io/badge/TypeScript-30363d?style=flat-square&logo=typescript&logoColor=c9d1d9" alt="TypeScript"> <img src="https://img.shields.io/badge/CSS-30363d?style=flat-square&logo=css&logoColor=c9d1d9" alt="CSS"> &nbsp; <a href="https://github.com/miguelacaceresrios/newt">miguelacaceresrios/newt</a>
+<img src="https://skillicons.dev/icons?i=ts,css&theme=dark" height="28" alt="TypeScript, CSS"> &nbsp;&nbsp; <a href="https://github.com/miguelacaceresrios/newt">Código ↗</a>
 
 </td>
 </tr>
-
 <tr>
 <td valign="top" width="28%">
 
-<h6>GIT · MARKETPLACE</h6>
-<img src="https://img.shields.io/github/package-json/v/miguelacaceresrios/apus-affinis?style=flat-square&label=&color=30363d" alt="versión">
+<h6>GIT · MARKETPLACE · <img src="https://img.shields.io/github/package-json/v/miguelacaceresrios/apus-affinis?style=flat-square&label=&color=30363d" height="14" alt="versión"></h6>
+
 <h3>apus-affinis</h3>
 
 </td>
@@ -166,16 +137,15 @@ Personaliza la interfaz de VS Code completa (barra de título, pestañas, cursor
 
 Add, commit y push desde el editor en un solo paso. Escanea secretos antes de subir y bloquea el push si encuentra uno.
 
-<img src="https://img.shields.io/badge/TypeScript-30363d?style=flat-square&logo=typescript&logoColor=c9d1d9" alt="TypeScript"> &nbsp; <a href="https://github.com/miguelacaceresrios/apus-affinis">miguelacaceresrios/apus-affinis</a>
+<img src="https://skillicons.dev/icons?i=ts&theme=dark" height="28" alt="TypeScript"> &nbsp;&nbsp; <a href="https://github.com/miguelacaceresrios/apus-affinis">Código ↗</a>
 
 </td>
 </tr>
-
 <tr>
 <td valign="top" width="28%">
 
-<h6>EN DESARROLLO</h6>
-<img src="https://img.shields.io/github/package-json/v/miguelacaceresrios/TierLens?style=flat-square&label=&color=30363d" alt="versión">
+<h6>EN DESARROLLO · <img src="https://img.shields.io/github/package-json/v/miguelacaceresrios/TierLens?style=flat-square&label=&color=30363d" height="14" alt="versión"></h6>
+
 <h3>TierLens</h3>
 
 </td>
@@ -183,10 +153,18 @@ Add, commit y push desde el editor en un solo paso. Escanea secretos antes de su
 
 Muestra como tablero visual las tierlists de mejoras de cada proyecto, para decidir qué va primero sin releer listas.
 
-<img src="https://img.shields.io/badge/TypeScript-30363d?style=flat-square&logo=typescript&logoColor=c9d1d9" alt="TypeScript"> &nbsp; <a href="https://github.com/miguelacaceresrios/TierLens">miguelacaceresrios/TierLens</a>
+<img src="https://skillicons.dev/icons?i=ts&theme=dark" height="28" alt="TypeScript"> &nbsp;&nbsp; <a href="https://github.com/miguelacaceresrios/TierLens">Código ↗</a>
 
 </td>
 </tr>
 </table>
 
 <br>
+
+<p align="center">
+<sub>
+Arauca, Colombia · trabajo remoto
+<!-- &nbsp;·&nbsp; <a href="mailto:TU_CORREO">correo</a> -->
+<!-- &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/TU_USUARIO">LinkedIn</a> -->
+</sub>
+</p>
