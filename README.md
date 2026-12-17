@@ -134,3 +134,59 @@ El torniquete nunca abre dos veces.
 </table>
  
 <br>
+
+<table align="center">
+
+<tr>
+<td valign="top" width="28%">
+
+<h6>UI · WORKBENCH</h6>
+<img src="https://img.shields.io/github/package-json/v/miguelacaceresrios/newt/master?style=flat-square&label=&color=30363d" alt="versión">
+<h3>Newt</h3>
+
+</td>
+<td valign="top" width="72%">
+
+Personaliza la interfaz de VS Code completa (barra de título, pestañas, cursores, wallpaper), no solo los colores. Vuelve a inyectarse sola después de cada update.
+
+<img src="https://img.shields.io/badge/TypeScript-30363d?style=flat-square&logo=typescript&logoColor=c9d1d9" alt="TypeScript"> <img src="https://img.shields.io/badge/CSS-30363d?style=flat-square&logo=css&logoColor=c9d1d9" alt="CSS"> &nbsp; <a href="https://github.com/miguelacaceresrios/newt">miguelacaceresrios/newt</a>
+
+</td>
+</tr>
+
+<tr>
+<td valign="top" width="28%">
+
+<h6>GIT · MARKETPLACE</h6>
+<img src="https://img.shields.io/github/package-json/v/miguelacaceresrios/apus-affinis?style=flat-square&label=&color=30363d" alt="versión">
+<h3>apus-affinis</h3>
+
+</td>
+<td valign="top" width="72%">
+
+Add, commit y push desde el editor en un solo paso. Escanea secretos antes de subir y bloquea el push si encuentra uno.
+
+<img src="https://img.shields.io/badge/TypeScript-30363d?style=flat-square&logo=typescript&logoColor=c9d1d9" alt="TypeScript"> &nbsp; <a href="https://github.com/miguelacaceresrios/apus-affinis">miguelacaceresrios/apus-affinis</a>
+
+</td>
+</tr>
+
+<tr>
+<td valign="top" width="28%">
+
+<h6>EN DESARROLLO</h6>
+<img src="https://img.shields.io/github/package-json/v/miguelacaceresrios/TierLens?style=flat-square&label=&color=30363d" alt="versión">
+<h3>TierLens</h3>
+
+</td>
+<td valign="top" width="72%">
+
+Muestra como tablero visual las tierlists de mejoras de cada proyecto, para decidir qué va primero sin releer listas.
+
+<img src="https://img.shields.io/badge/TypeScript-30363d?style=flat-square&logo=typescript&logoColor=c9d1d9" alt="TypeScript"> &nbsp; <a href="https://github.com/miguelacaceresrios/TierLens">miguelacaceresrios/TierLens</a>
+
+</td>
+</tr>
+</table>
+
+<br>
