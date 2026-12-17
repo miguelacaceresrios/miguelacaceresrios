@@ -42,7 +42,7 @@ Inscripción y pago en línea de los eventos de CrossFit más grandes de Arauca.
 </td>
 <td valign="top" width="50%">
 
-<h6>CLIENTE EN EE. UU. — EN PRODUCCIÓN</h6>
+<h6>EN PRODUCCIÓN — EE.UU </h6>
 
 <h2>Electric Sunshine Cult</h2>
 
@@ -161,10 +161,4 @@ Muestra como tablero visual las tierlists de mejoras de cada proyecto, para deci
 
 <br>
 
-<p align="center">
-<sub>
-Arauca, Colombia · trabajo remoto
-<!-- &nbsp;·&nbsp; <a href="mailto:TU_CORREO">correo</a> -->
-<!-- &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/TU_USUARIO">LinkedIn</a> -->
-</sub>
 </p>
