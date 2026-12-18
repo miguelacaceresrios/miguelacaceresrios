@@ -124,10 +124,3 @@ Add, commit y push desde el editor en un solo paso. Escanea secretos antes de su
 
 <p align="center"><sub>También: <a href="https://github.com/miguelacaceresrios/newt">Newt</a>, personalización completa de la interfaz de VS Code que se reinyecta sola tras cada update.</sub></p>
 
-<br>
-<h2 align="center">CONTACTO</h2>
-
-<p align="center">
-Abierto a roles backend remotos · Go / Node.js<br>
- &nbsp;·&nbsp; <a href="https://isometricaldigitalsolutions.com">Isometrical Digital Solutions</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/miguel-angel-caceres-rios-393405297/">LinkedIn</a>
-</p>
