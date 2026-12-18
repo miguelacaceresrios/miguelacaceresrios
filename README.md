@@ -6,7 +6,7 @@
 
 Desarrollador backend con más de 14 años programando. Construyo sistemas que están en producción con clientes reales: pagos en línea confirmados por webhook, licencias firmadas con Ed25519 y control de acceso físico con hardware propio.
 
-Trabajo principalmente con Go, Node.js y SQLite, y me importa que el sistema sea correcto antes que vistoso. Estudio Ingeniería de Sistemas y busco un equipo remoto donde el backend sea el centro del producto.
+Trabajo principalmente con Go, Node.js y SQLite.
 
 </td>
 <td valign="top" width="36%">
