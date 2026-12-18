@@ -4,49 +4,46 @@
 
 <h2>SOBRE MÍ</h2>
 
-Desde 2012 he enfocado mi vida en el desarrollo de videojuegos, una pasión que nació en mi infancia y definió mi camino profesional. Sin contar con herramientas ni guía, mis primeros pasos fueron autodidactas y llenos de ensayo y error.
+Desarrollador backend con más de 14 años programando. Construyo sistemas que están en producción con clientes reales: pagos en línea confirmados por webhook, licencias firmadas con Ed25519 y control de acceso físico con hardware propio.
 
-En 2014 comencé a trabajar con distintos motores y lenguajes de programación, creando mis primeros prototipos. Con el tiempo desarrollé mejores hábitos, dominio técnico y una visión más completa de la ingeniería de software. En 2023 destaqué en mis estudios técnicos y actualmente continúo mi formación universitaria, con la meta de consolidar mi carrera en la industria tecnológica.
+Trabajo principalmente con Go, Node.js y SQLite, y me importa que el sistema sea correcto antes que vistoso. Estudio Ingeniería de Sistemas y busco un equipo remoto donde el backend sea el centro del producto.
 
 </td>
 <td valign="top" width="36%">
 
-<h6>EN CURSO</h2>
+<h6>EN CURSO</h6>
 
 **Remo**<br>v0.1: socios, planes, pagos y torniquete simulado
 
-**Cicada**<br>estudio para hacer música electrónica con codigo
-
-**collocalia **<br>flujo de releases automatizado
+**Cicada**<br>estudio para hacer música electrónica con código
 
 </td>
 </tr>
 </table>
 
 <br>
-
 <table align="center">
 <tr>
 <td valign="top" width="50%">
 
-<h6>EN PRODUCCIÓN — ARAUCA</h6>
+<h6>EN PRODUCCIÓN — COLOMBIA</h6>
 
 <h2>Champion Sport Events</h2>
 
-Inscripción y pago en línea de los eventos de CrossFit más grandes de Arauca. El pago lo confirma el webhook de Stripe, nunca el navegador.
+Inscripción y pago en línea para los eventos de CrossFit más grandes de la región. El pago lo confirma el webhook de Stripe, nunca el navegador.
 
 <img src="https://skillicons.dev/icons?i=nodejs,js,sqlite&theme=dark" height="28" alt="Node.js, JavaScript, SQLite"> &nbsp;<sub>+ Stripe</sub>
 
-<!-- <a href="https://championsportevents.com/">Sitio ↗</a> -->
+<a href="https://championsportevents.com/">Sitio ↗</a>
 
 </td>
 <td valign="top" width="50%">
 
-<h6>EN PRODUCCIÓN — EE.UU </h6>
+<h6>EN PRODUCCIÓN — EE. UU.</h6>
 
 <h2>Electric Sunshine Cult</h2>
 
-Más de 20 herramientas de música en el navegador para un sello independiente con más de 100 artistas. 
+Más de 20 herramientas de música en el navegador para un sello independiente con más de 100 artistas.
 
 <img src="https://skillicons.dev/icons?i=threejs&theme=dark" height="28" alt="three.js"> &nbsp;<sub>+ WebGPU</sub>
 
@@ -57,8 +54,7 @@ Más de 20 herramientas de música en el navegador para un sello independiente c
 </table>
 
 <br>
-
-<h2 align="center">HERRAMIENTAS</h2>
+<h2 align="center">SISTEMAS</h2>
 
 <table align="center">
 <tr>
@@ -90,7 +86,7 @@ Instala y actualiza las apps de un negocio, con o sin internet. Licencias firmad
 </td>
 <td valign="top" width="33%">
 
-<h6>EN DISEÑO</h6>
+<h6>EN DESARROLLO · v0.1</h6>
 
 <h3>Remo</h3>
 
@@ -105,26 +101,9 @@ Mensualidades de gimnasio y un torniquete que abre con la cédula. Nunca abre do
 </table>
 
 <br>
-
-<h2 align="center">EXTENSIONES PARA VS CODE</h2>
+<h2 align="center">TOOLING</h2>
 
 <table align="center">
-<tr>
-<td valign="top" width="28%">
-
-<h6>UI · WORKBENCH · <img src="https://img.shields.io/github/package-json/v/miguelacaceresrios/newt/master?style=flat-square&label=&color=30363d" height="14" alt="versión"></h6>
-
-<h3>Newt</h3>
-
-</td>
-<td valign="top" width="72%">
-
-Personaliza la interfaz de VS Code completa (barra de título, pestañas, cursores, wallpaper), no solo los colores. Vuelve a inyectarse sola después de cada update.
-
-<img src="https://skillicons.dev/icons?i=ts,css&theme=dark" height="28" alt="TypeScript, CSS"> &nbsp;&nbsp; <a href="https://github.com/miguelacaceresrios/newt">Código ↗</a>
-
-</td>
-</tr>
 <tr>
 <td valign="top" width="28%">
 
@@ -141,24 +120,14 @@ Add, commit y push desde el editor en un solo paso. Escanea secretos antes de su
 
 </td>
 </tr>
-<tr>
-<td valign="top" width="28%">
-
-<h6>EN DESARROLLO · <img src="https://img.shields.io/github/package-json/v/miguelacaceresrios/TierLens?style=flat-square&label=&color=30363d" height="14" alt="versión"></h6>
-
-<h3>TierLens</h3>
-
-</td>
-<td valign="top" width="72%">
-
-Muestra como tablero visual las tierlists de mejoras de cada proyecto, para decidir qué va primero sin releer listas.
-
-<img src="https://skillicons.dev/icons?i=ts&theme=dark" height="28" alt="TypeScript"> &nbsp;&nbsp; <a href="https://github.com/miguelacaceresrios/TierLens">Código ↗</a>
-
-</td>
-</tr>
 </table>
 
-<br>
+<p align="center"><sub>También: <a href="https://github.com/miguelacaceresrios/newt">Newt</a>, personalización completa de la interfaz de VS Code que se reinyecta sola tras cada update.</sub></p>
 
+<br>
+<h2 align="center">CONTACTO</h2>
+
+<p align="center">
+Abierto a roles backend remotos · Go / Node.js<br>
+<a href="mailto:TU_CORREO">Correo</a> &nbsp;·&nbsp; <a href="https://isometricaldigitalsolutions.com">Isometrical Digital Solutions</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/TU_LINKEDIN">LinkedIn</a>
 </p>
