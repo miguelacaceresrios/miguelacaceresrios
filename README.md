@@ -11,13 +11,13 @@ En 2014 comencé a trabajar con distintos motores y lenguajes de programación, 
 </td>
 <td valign="top" width="36%">
 
-<h6>EN CURSO</h6>
+<h6>EN CURSO</h2>
 
 **Remo**<br>v0.1: socios, planes, pagos y torniquete simulado
 
-**Champion**<br>vitrina de eventos pasados
+**Cicada**<br>estudio para hacer música electrónica con codigo
 
-**Arca**<br>flujo de releases automatizado
+**collocalia **<br>flujo de releases automatizado
 
 </td>
 </tr>
@@ -58,7 +58,7 @@ Más de 20 herramientas de música en el navegador para un sello independiente c
 
 <br>
 
-<h6 align="center">HERRAMIENTAS</h6>
+<h2 align="center">HERRAMIENTAS</h2>
 
 <table align="center">
 <tr>
@@ -106,7 +106,7 @@ Mensualidades de gimnasio y un torniquete que abre con la cédula. Nunca abre do
 
 <br>
 
-<h6 align="center">EXTENSIONES PARA VS CODE</h6>
+<h2 align="center">EXTENSIONES PARA VS CODE</h2>
 
 <table align="center">
 <tr>
