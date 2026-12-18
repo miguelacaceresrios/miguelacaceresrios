@@ -129,5 +129,5 @@ Add, commit y push desde el editor en un solo paso. Escanea secretos antes de su
 
 <p align="center">
 Abierto a roles backend remotos · Go / Node.js<br>
-<a href="mailto:TU_CORREO">Correo</a> &nbsp;·&nbsp; <a href="https://isometricaldigitalsolutions.com">Isometrical Digital Solutions</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/TU_LINKEDIN">LinkedIn</a>
+ &nbsp;·&nbsp; <a href="https://isometricaldigitalsolutions.com">Isometrical Digital Solutions</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/miguel-angel-caceres-rios-393405297/">LinkedIn</a>
 </p>
