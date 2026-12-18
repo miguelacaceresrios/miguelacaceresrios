@@ -46,7 +46,7 @@ Inscripción y pago en línea de los eventos de CrossFit más grandes de Arauca.
 
 <h2>Electric Sunshine Cult</h2>
 
-Más de 20 herramientas de música en el navegador para un sello independiente con más de 100 artistas. Dev principal.
+Más de 20 herramientas de música en el navegador para un sello independiente con más de 100 artistas. 
 
 <img src="https://skillicons.dev/icons?i=threejs&theme=dark" height="28" alt="three.js"> &nbsp;<sub>+ WebGPU</sub>
 
