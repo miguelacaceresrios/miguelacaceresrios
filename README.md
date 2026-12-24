@@ -1,4 +1,4 @@
-<table align="center">
+ <table align="center">
 <tr>
 <td valign="top" width="64%">
 
@@ -124,4 +124,4 @@ Add, commit y push desde el editor en un solo paso. Escanea secretos antes de su
 
 <p align="center"><sub>También: <a href="https://github.com/miguelacaceresrios/newt">Newt</a>, personalización completa de la interfaz de VS Code que se reinyecta sola tras cada update.</sub></p>
 
-![miguelacaceresrios](https://TU-PROYECTO.vercel.app/api/card?user=miguelacaceresrios&layout=banner&modules=stack&radius=10&scale=0.85&top=20&palette=rainbow&avatar=1&theme=rainbow&bg=0b0b0b&muted=72d57d&accent=ff3333)
+<!-- ![miguelacaceresrios](https://TU-PROYECTO.vercel.app/api/card?user=miguelacaceresrios&layout=banner&modules=stack&radius=10&scale=0.85&top=20&palette=rainbow&avatar=1&theme=rainbow&bg=0b0b0b&muted=72d57d&accent=ff3333) -> 
