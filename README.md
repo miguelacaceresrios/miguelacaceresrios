@@ -122,6 +122,22 @@ Add, commit y push desde el editor en un solo paso. Escanea secretos antes de su
 </tr>
 </table>
 
-<p align="center"><sub>También: <a href="https://github.com/miguelacaceresrios/newt">Newt</a>, personalización completa de la interfaz de VS Code que se reinyecta sola tras cada update.</sub></p>
+<table align="center">
+<tr>
+<td valign="top" width="28%">
+
+<h6>UI · WORKBENCH · <img src="https://img.shields.io/github/package-json/v/miguelacaceresrios/newt/master?style=flat-square&label=&color=30363d" height="14" alt="versión"></h6>
+
+<h3>Newt</h3>
+
+</td>
+<td valign="top" width="72%">
+
+Personaliza la interfaz de VS Code completa (barra de título, pestañas, cursores, wallpaper), no solo los colores. Vuelve a inyectarse sola después de cada update.
+
+<img src="https://skillicons.dev/icons?i=ts,css&theme=dark" height="28" alt="TypeScript, CSS"> &nbsp;&nbsp; <a href="https://github.com/miguelacaceresrios/newt">Código ↗</a>
+
+</td>
+</tr>
 
 <!-- ![miguelacaceresrios](https://TU-PROYECTO.vercel.app/api/card?user=miguelacaceresrios&layout=banner&modules=stack&radius=10&scale=0.85&top=20&palette=rainbow&avatar=1&theme=rainbow&bg=0b0b0b&muted=72d57d&accent=ff3333) -> 
