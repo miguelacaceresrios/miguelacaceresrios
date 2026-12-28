@@ -1,40 +1,8 @@
 <div align="center"><img src="https://i.postimg.cc/7ZMmj0Ss/a.webp" width="100%" alt="banner"></div><br>
 <table align="center" width="85%"><tr valign="middle"><td align="left"><h1>Sobre mí</h1><p><b>Desde 2012</b> he enfocado mi vida en el desarrollo de videojuegos, una pasión que nació en mi infancia y definió mi camino profesional. Sin contar con herramientas ni guía, mis primeros pasos fueron autodidactas y llenos de ensayo y error.</p><p>En <b>2014</b> comencé a trabajar con distintos motores y lenguajes de programación, creando mis primeros prototipos. Con el tiempo desarrollé mejores hábitos, dominio técnico y una visión más completa de la ingeniería de software. En <b>2023</b> destaqué en mis estudios técnicos y actualmente continúo mi formación universitaria, con la meta de consolidar mi carrera en la industria tecnológica.</p></td></tr></table>
 
---- 
-
-
-
-<!-- ====================== CLAPTRAP + SPOTIFY ====================== -->
-
-<table align="center" width="92%">
-<tr valign="top">
-
-<td width="60%" valign="top">
-
-<table width="100%">
-<tr valign="middle">
-
-<td width="28%" align="center">
-<img src="https://i.imgur.com/MuK4B7L.png" width="130" style="border-radius:50%;" alt="claptrap">
-</td>
-
-<td width="40%" align="center" valign="middle">
-
-<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=macaceres0905-co&redirect=true">
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=macaceres0905-co&cover_image=true&theme=apple&show_offline=false&background_color=121212&interchange=false&profanity=false&mode=dark" width="100%" alt="Spotify">
-</a>
-
-</td>
-
-</tr>
-</table>
-
 ---
-
-
-
-<!-- i hate making this --> <!-- i fix that lol -->
+<!-- i hate making this -->
 <table align="center" width="92%">  <tr valign="top">  <td align="right" width="50%"> <pre>
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⣤⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠻⣿⣿⣿⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
@@ -145,11 +113,4 @@
     </td>
     <td width="35%" align="center" valign="top">
       <!-- Stats con ancho pequeño fijo (200px es pequeño) -->
-      <img src="https://gh-stats.com/api/miguelacaceresrios" width="200" alt="GitHub Stats">
-    </td>
-  </tr>
 </table>
-
-
-<!-- footer con frase
--->
