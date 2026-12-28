@@ -1,4 +1,6 @@
- <table align="center">
+<p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
+
+<table align="center">
 <tr>
 <td valign="top" width="64%">
 
@@ -77,7 +79,7 @@ Ventas, inventario, compras y reportes para un gimnasio. Doce cajas venden lo mi
 
 <h3>lunaris</h3>
 
-Catálogo, pagos con Wompi y administración. El stock se reserva mientras el cliente paga, y un reintento nunca cobra dos veces.
+Catálogo, pagos con Wompi y administración. El stock se reserva mientras el cliente paga, y un reintento nunca crea un segundo pedido.
 
 <img src="https://skillicons.dev/icons?i=dotnet,svelte,docker&theme=dark" height="28" alt=".NET, Svelte, Docker"> &nbsp;<sub>+ SQL Server</sub>
 
@@ -170,5 +172,4 @@ Personaliza la interfaz de VS Code completa (barra de título, pestañas, cursor
 
 </td>
 </tr>
-
-<!-- ![miguelacaceresrios](https://TU-PROYECTO.vercel.app/api/card?user=miguelacaceresrios&layout=banner&modules=stack&radius=10&scale=0.85&top=20&palette=rainbow&avatar=1&theme=rainbow&bg=0b0b0b&muted=72d57d&accent=ff3333) -> 
+</table>
