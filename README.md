@@ -30,9 +30,6 @@
 
 
 
-
-
-
 <!-- preparacion academica -->
 <section> <h1 align="center">estudios</h1>
 <p align="justify">
