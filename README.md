@@ -19,46 +19,6 @@
 <img src="https://i.imgur.com/MuK4B7L.png" width="130" style="border-radius:50%;" alt="claptrap">
 </td>
 
-<td width="72%" align="left">
-
-<h3>@claptrap</h3>
-
-<p>
-Bot modular orientado a traducción global, administración y automatización
-para comunidades multilenguaje.
-</p>
-
-<p>
-• traducción en tiempo real<br>
-• moderación<br>
-• comandos utilitarios<br>
-• herramientas administrativas
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2">
-
-<pre>
-status   : online
-uptime   : 99.97%
-langs    : es / en / fr
-runtime  : nodejs
-</pre>
-
-<blockquote>
-Asistente inspirado en Claptrap para comunidades globales y gestión distribuida.
-</blockquote>
-
-</td>
-</tr>
-
-</table>
-
-</td>
-
 <td width="40%" align="center" valign="middle">
 
 <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=macaceres0905-co&redirect=true">
@@ -169,41 +129,6 @@ Asistente inspirado en Claptrap para comunidades globales y gestión distribuida
 <h3> <a href="https://www.linkedin.com/pulse/lisp-el-lenguaje-que-sembr%C3%B3-las-ra%C3%ADces-de-la-caceres-rios-ozlme/"> ✦ LISP: raíces de la IA </a></h3>
 <p>Historia y fundamentos de la IA moderna.<br> Un recorrido por el lenguaje que sentó las bases de los sistemas inteligentes actuales.</p></td></tr><tr><td align="left" valign="top" style="padding: 4px 28px 18px 28px;"><h3 style="margin: 0 0 10px 0; font-size: 18px;"><a href="https://www.linkedin.com/pulse/descubriendo-el-poder-de-wsl-puente-invisible-entre-y-caceres-rios-dzoee/">✦ WSL: Windows + Linux</a></h3><p style="margin: 0 0 12px 0; line-height: 1.5; font-size: 14px;">Desarrollo híbrido sin fricciones.<br>Linux y Windows integrados para un flujo moderno, eficiente y escalable.</p></td></tr><tr><td align="left" valign="top" style="padding: 4px 28px 18px 28px;"><h3 style="margin: 0 0 10px 0; font-size: 18px;"><a href="#">✦ NixOS y la ingeniería de sistemas moderna</a></h3><p style="margin: 0 0 12px 0; line-height: 1.5; font-size: 14px;">Automatización, reproducibilidad y control total del entorno.<br>Una mirada al impacto de NixOS en los flujos de desarrollo modernos.</p></td></tr> nbsp; </table></td><td align="center" width="40%" valign="middle"><a href="https://spotify-github-profile.kittinanx.com/api/view?uid=macaceres0905-co&redirect=true"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=macaceres0905-co&cover_image=true&theme=apple&show_offline=false&background_color=121212&interchange=false&profanityfalse&mode=dark" width="100%" alt="Spotify Profile" /></a></td></tr></table>
 <!--  ------------------------------------------------------------------------------------------------------------------------------------------------------------>
-<!-- ====================== EL OJO DE SAURON ====================== -->
-<table width="100%">
-  <tr>
-    <td colspan="2">
-      <img src=./assets/sauron.svg width="100%" alt="El Ojo de Sauron Banner" />
-    </td>
-  </tr>
-  <tr>
-    <td width="70%" valign="top">
-      <p>
-        Plataforma de monitoreo y análisis de actividad desarrollada con fines académicos y de investigación en ciberseguridad.
-        Diseñada para estudiar telemetría, eventos del sistema, comportamiento de entrada y trazabilidad operativa
-        dentro de entornos controlados y autorizados.
-      </p>
-      <ul>
-        <li>Captura y análisis de eventos del sistema</li>
-        <li>Arquitectura orientada a investigación forense</li>
-        <li>Registro estructurado y procesamiento de telemetría</li>
-        <li>Implementación con enfoque ético y educativo</li>
-      </ul>
-      <p>
-        <a href="https://github.com/miguelacaceresrios/ojo-de-sauron">🔗 Ver repositorio</a>
-      </p>
-    </td>
-    <td width="30%" valign="top" align="center">
-      <img src="https://placehold.co/350x420?text=SVG+%2F+Stats" width="100%" alt="Project Stats" />
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<table width="100%" cellpadding="0" cellspacing="0">
-  <tr>
-    <td width="65%" valign="top">
       <!-- Banner SVG (ajusta el ancho) -->
       <img src="tu-banner.svg" width="400" alt="Banner">
       <h3>Resumen de comunidad</h3>
