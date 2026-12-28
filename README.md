@@ -6,7 +6,7 @@
 
 Desarrollador backend con más de 14 años programando. Construyo sistemas que están en producción con clientes reales: pagos en línea confirmados por webhook, licencias firmadas con Ed25519 y control de acceso físico con hardware propio.
 
-Trabajo principalmente con Go, Node.js y SQLite.
+Trabajo principalmente con C# / .NET y SQL Server, y también con Go y Node.js.
 
 </td>
 <td valign="top" width="36%">
@@ -55,6 +55,37 @@ Más de 20 herramientas de música en el navegador para un sello independiente c
 
 <br>
 <h2 align="center">SISTEMAS</h2>
+
+<table align="center">
+<tr>
+<td valign="top" width="50%">
+
+<h6>PUNTO DE VENTA · .NET 10</h6>
+
+<h3>Nepenthes</h3>
+
+Ventas, inventario, compras y reportes para un gimnasio. Doce cajas venden lo mismo a la vez y no sobra ni falta una unidad: el CI lo prueba contra SQL Server.
+
+<img src="https://skillicons.dev/icons?i=dotnet,react,astro,docker&theme=dark" height="28" alt=".NET, React, Astro, Docker"> &nbsp;<sub>+ SQL Server</sub>
+
+<a href="https://github.com/miguelacaceresrios/Nepenthes">Código ↗</a>
+
+</td>
+<td valign="top" width="50%">
+
+<h6>TIENDA EN LÍNEA · .NET 10</h6>
+
+<h3>lunaris</h3>
+
+Catálogo, pagos con Wompi y administración. El stock se reserva mientras el cliente paga, y un reintento nunca cobra dos veces.
+
+<img src="https://skillicons.dev/icons?i=dotnet,svelte,docker&theme=dark" height="28" alt=".NET, Svelte, Docker"> &nbsp;<sub>+ SQL Server</sub>
+
+<a href="https://github.com/miguelacaceresrios/lunaris">Código ↗</a>
+
+</td>
+</tr>
+</table>
 
 <table align="center">
 <tr>
